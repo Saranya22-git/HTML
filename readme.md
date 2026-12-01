@@ -105,6 +105,26 @@ Hey everybody!!!
 
 ### **What is a Web Application?**
 
+*A web application is a software application that runs in a web browser and allows users to perform tasks or interact with data.*
+
+**Examples:**
+
+- *Gmail*
+- *Google Docs*
+- *Canva*
+- *Google Sheets*
+
+**Features of a Web Application**
+
+- *User interaction*
+- *Login and registration*
+- *Data processing*
+- *Saving information*
+- *Updating information*
+- *Searching and filtering*
+- *Real-time communication*
+
+
 ## **How does a website work?**
 
 ## **What is a Web Browser?**
