@@ -11,7 +11,12 @@ Hey everybody!!!
     - [**What is a Website?**](#what-is-a-website)
     - [**What is a Webpage?**](#what-is-a-webpage)
     - [**What is a Web Application?**](#what-is-a-web-application)
-  - [**How does a website work?**](#how-does-a-website-work)
+    - [**How does a website work?**](#how-does-a-website-work)
+      - [**Client**](#client)
+      - [**Server**](#server)
+      - [**Client-Server Architecture**](#client-server-architecture)
+      - [**Request**](#request)
+      - [**Response**](#response)
   - [**What is a Web Browser?**](#what-is-a-web-browser)
 
 
@@ -149,7 +154,82 @@ Hey everybody!!!
 
 ---
 
-## **How does a website work?**
+### **How does a website work?**
+
+#### **Client**
+
+**What is a Client?**
+
+*A client is a device or software application that requests services or resources from a server.*
+
+**Example:**
+
+- *Your laptop*
+- *Your mobile phone*
+- *Google Chrome*
+- *Firefox*
+- *Safari*
+
+---
+
+#### **Server**
+
+**What is a Server?**
+
+*A server is a computer or software system that receives requests from clients and provides the requested resources or services.*
+
+**Example:**
+
+- *Web servers*
+- *Application servers*
+- *Database servers*
+
+---
+
+#### **Client-Server Architecture**
+
+**What is Client-Server Architecture?**
+
+*Client-Server Architecture is a computing model in which clients request resources or services and servers process those requests and provide responses.*
+
+**How does it work?**
+
+1. *The user enters a website address*
+2. *The browser sends a request*
+3. *The server receives the request*
+4. *The server processes the request*
+5. *The server sends a response*
+6. *The browser displays the webpage*
+
+*This communication happens over a network using protocols such as HTTP or HTTPS.*
+
+---
+
+#### **Request**
+
+**What is a Request?**
+
+*A request is a message sent by a client to a server asking for a resource or service.*
+
+**Example:** *When you open YouTube, your browser sends requests to obtain webpage content and other resources.*
+
+**Common HTTP request methods:**
+
+| **Method** | **Purpose** |
+| ---------- | ----------- |
+| GET | Retrieve information |
+| POST | Submit information |
+| PUT | Replace information |
+| PATCH | Partially update information |
+| DELETE | Delete information |
+
+---
+
+#### **Response**
+
+**What is a Response?**
+
+
 
 ## **What is a Web Browser?**
 
