@@ -189,6 +189,8 @@ Hey everybody!!!
 - *Application servers*
 - *Database servers*
 
+![alt text](image-1.png)
+
 ---
 
 #### **Client-Server Architecture**
@@ -207,6 +209,8 @@ Hey everybody!!!
 6. *The browser displays the webpage*
 
 *This communication happens over a network using protocols such as HTTP or HTTPS.*
+
+![alt text](image-2.png)
 
 ---
 
@@ -267,6 +271,27 @@ Hey everybody!!!
 *DNS stands for Domain Name System. It translates human-readable domain names into IP addresses that computers use to identify servers on a network.*
 
 *For example, You remember a person's name instead of remembering their phone number. Similarly you type ```www.google.com``` DNS helps your device find the corresponding IP address.*
+
+![alt text](image-3.png)
+
+---
+
+**How does a Browser load a website?**
+
+*Imagine you open ```www.example.com```*
+
+![alt text](image-4.png)
+
+**Step-by-step process:**
+- *You enter the website URL in the browser*
+- *The browser identifies the domain name*
+- *DNS helps find the server's IP address*
+- *The browser establishes a connection with the server*
+- *The browser sends an HTTP or HTTPS request*
+- *The server processes the request*
+- *The server sends back an HTTP response*
+- *The browser receives HTML, CSS, JavaScript and other resources*
+- *The browser processes these resources and displays the webpage*
 
 ---
 
