@@ -124,6 +124,30 @@ Hey everybody!!!
 - *Searching and filtering*
 - *Real-time communication*
 
+---
+
+**Difference between Website and Web Application?**
+
+| **Website** | **Web Application** |
+| ----------- | ------------------- |
+| Primarily provides information | Primarily provides functionality |
+| Often focuses on reading content | Focuses on user interaction |
+| May have limited interaction | Usually has more interaction |
+| **Example:** Informational website | **Example:** Gmail |
+| **Example:** College information page | **Example:** Google Docs |
+
+---
+
+**Difference between Webpage and Website?**
+
+| **Webpage** | **Website** |
+| ----------- | ----------- |
+| Single document | Collection of related pages |
+| Has its own URL | Has a domain name |
+| Part of a website(usually) | Contains multiple webpages |
+| **Example:** About page | **Example:** College website |
+
+---
 
 ## **How does a website work?**
 
