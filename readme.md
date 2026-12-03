@@ -7,6 +7,7 @@ Hey everybody!!!
 - [**Web Development Foundations**](#web-development-foundations)
   - [**Introduction to the Web**](#introduction-to-the-web)
     - [**What is the Internet?**](#what-is-the-internet)
+  - [](#)
     - [**What is the World Wide Web (WWW)?**](#what-is-the-world-wide-web-www)
     - [**What is a Website?**](#what-is-a-website)
     - [**What is a Webpage?**](#what-is-a-webpage)
@@ -17,6 +18,7 @@ Hey everybody!!!
       - [**Client-Server Architecture**](#client-server-architecture)
       - [**Request**](#request)
       - [**Response**](#response)
+      - [**DNS**](#dns)
   - [**What is a Web Browser?**](#what-is-a-web-browser)
 
 
@@ -39,6 +41,7 @@ Hey everybody!!!
 
 *All these activities use the Internet*
 
+![Diagram of the Internet](Internet.jpg)
 ---
 
 **How does the Internet work?**
@@ -229,7 +232,41 @@ Hey everybody!!!
 
 **What is a Response?**
 
+*A response is a message sent by a server back to a client after processing a request.*
 
+*A response may contain:*
+- *HTML documents*
+- *CSS files*
+- *JavaScript files*
+- *Images*
+- *Videos*
+- *JSON data*
+- *Status codes*
+
+**Common HTTP status codes**
+
+| **Status code** | **Meaning** |
+| --------------- | ----------- |
+| 200 | OK - Request successful |
+| 201 | Created |
+| 301 | Moved permanently |
+| 400 | Bad request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not found |
+| 500 | Internal server error |
+
+---
+
+#### **DNS**
+
+**What is DNS?**
+
+*DNS stands for Domain Name System. It translates human-readable domain names into IP addresses that computers use to identify servers on a network.*
+
+*For example, You remember a person's name instead of remembering their phone number. Similarly you type ```www.google.com``` DNS helps your device find the corresponding IP address.*
+
+---
 
 ## **What is a Web Browser?**
 
