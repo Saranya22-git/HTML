@@ -41,7 +41,7 @@ Hey everybody!!!
 
 *All these activities use the Internet*
 
-![Diagram of the Internet](Internet.jpg)
+![alt text](Internet.jpg)
 ---
 
 **How does the Internet work?**
