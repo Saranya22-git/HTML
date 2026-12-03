@@ -55,6 +55,8 @@ Hey everybody!!!
 - *The server processes the request and sends information back*
 - *Your browser displays the Google webpage*
 
+![alt text](image.png)
+
 ---
 
 ### **What is the World Wide Web (WWW)?**
