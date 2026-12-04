@@ -21,6 +21,10 @@ Hey everybody!!!
       - [**DNS**](#dns)
     - [**What is a Web Browser?**](#what-is-a-web-browser)
     - [**What is a Web Server?**](#what-is-a-web-server)
+    - [**HTTP and HTTPS**](#http-and-https)
+      - [**HTTP**](#http)
+      - [**HTTPS**](#https)
+    - [**URL**](#url)
 
 
 # **Web Development Foundations**
@@ -478,4 +482,158 @@ Hey everybody!!!
 
 ---
 
+### **HTTP and HTTPS**
 
+#### **HTTP**
+
+*HTTP stands for Hypertext Transfer Protocol. HTTP is an application-layer protocol used for communication between a client(browser) and a web server to transfer data.*
+
+*HTTP defines how this request and response communication happens*
+
+*Imagine you're opening a website*
+- *You enter a website address in Chrome*
+- *Your broswer sends request to the server*
+- *The server processes the request*
+- *The server sends a response*
+- *Your browser displays the webpage*
+
+*HTTP defines how this request and response communication happens.*
+
+---
+
+#### **HTTPS**
+
+*HTTPS stands for Hypertext Transfer Protocol Secure. HTTPS is a secure version of HTTP that uses TLS encryption to protect data exchanged between a client and a server.*
+
+*Suppose you're entering your password on a website*
+- *With HTTP, the communication is not encrypted by HTTP itself*
+- *With HTTPS, the communication is encrypted while travelling between your browser and the server*
+
+*This helps protect sensitive information from being read or modified during transmission*
+
+---
+
+**How does HTTP communication work?**
+
+![alt text](image-12.png)
+
+*The process*
+- *Client sends an HTTP request*
+- *Server receives the request*
+- *Server processes it*
+- *Server sends an HTTP response*
+- *Browser displays the result*
+
+**Example:** *When you visit ```https://www.example.com``` your browser requests the webpage and the server responds with the required content.*
+
+---
+
+**How does HTTPS work?**
+
+![alt text](image-13.png)
+
+*HTTPS uses TLS(Transport Layer Security) to secure communication*
+
+- *Browser connects to the server*
+- *Server provides its digital certificate*
+- *Browser verifies the certificate*
+- *Browser and server establish secure encryption keys*
+- *They communicate using encrypted data*
+
+*TLS is the modern security protocol. SSL is its older predecessor.*
+
+---
+
+**HTTP vs HTTPS**
+
+| **HTTP** | **HTTPS** |
+| -------- | --------- |
+| Hypertext Transfer Protocol | Hypertext Transfer Protocol Secure |
+| Communication is not encrypted by HTTP | Communication is encrypted using TLS |
+| Less secure | More secure |
+| Default port: 80 | Default port: 443 |
+| URL starts with ```http://``` | URL starts with ```https://``` |
+
+
+---
+
+- **Encryption:** *Converting readable data into protected data*
+- **TLS:** *Protocol that secures communication*
+- **Digital Certificate:** *Helps verify a website's identity*
+- **Authentication:** *Verifying identity*
+- **Data Integrity:** *Ensuring data has not been modified during transmission*
+
+---
+
+### **URL**
+
+*URL stands for Uniform Resource Locator. A URL is the address used to locate a resource on the internet, such as a webpage, image, video or document.*
+
+*Think of a URL as the home address of a website or a specific webpage.*
+
+*For example ```https://www.example.com/about``` This URL helps your browser locate the About page on the website*
+
+---
+
+**Structure of a URL**
+
+**URL structure:** *```https://www.example.com/products?id=25#details```*
+
+- **Protocol / Scheme:** *```https://``` Defines the communication protocol*
+- **Subdomain:** *```www``` An optional subdivision of a domain*
+- **Domain name:** *```example.com``` The website's registered domain name*
+- **Path:** *```/products``` Identifies a particular resource or route*
+- **Query parameter:** *```?id=25``` Passes additional information to the server or application*
+- **Fragment:** *```#details``` Points to a particular section of a webpage*
+
+---
+
+**URL components**
+
+- **Protocol:** *The protocol specifies how the browser communicates with the server*
+
+  **Examples:**
+  - *```http://```*
+  - *```https://```*
+
+- **Domain name:** *A domain name is the human-readable name used to access a website*
+
+  **Examples:**
+  - *```google.com```*
+  - *```amazon.com```*
+  - *```youtube.com```*
+
+- **Subdomain:** *A subdomain is an optional part added before the main domain*
+
+  **Examples:**
+  - *```www.google.com```*
+  - *```mail.google.com```*
+  - *```support.example.com```*
+
+- **Path:** *A path identifies a particular page or resource*
+
+  **Example:** *```https://example.com/about``` Here ```/about``` is the path*
+
+- **Query parameters:** *Query parameters pass additional information through a URL*
+
+  **Example:** *```https://example.com/search?category=books&price=500```*
+
+  - *```?``` starts the query string*
+  - *```category=books``` is the first parameter*
+  - *```&``` separates parameters*
+  - *```price=500``` is the second parameter*
+
+- **Fragment:** *A fragment identifies a specific section within a webpage*
+
+  **Example:** *```https://example.com/tutorial#html``` Here ```#html``` points to the section identifies by the ```html``` fragment identifier*
+
+---
+
+**What is the difference between URL and URI?**
+
+- **URI:** *Uniform Resource Identifier - identifies a resource*
+- **URL:** *Uniform Resource Locator - identifies a resource by specifying where it is located and how to access it*
+
+*A URL is a type of URL*
+
+---
