@@ -10,7 +10,6 @@
 - How does a Website work?
 - What is a Web Browser?
 - What is a Web Server?
-- What is a Client and Server?
 - What is HTTP?
 - What is HTTPS?
 - What is a URL?

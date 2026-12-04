@@ -368,7 +368,114 @@ Hey everybody!!!
 
 ### **What is a Web Server?**
 
-**
+*A web server is a software application or computer system that stores, processes, and delivers web content to clients through HTTP or HTTPS.*
 
+*For example, When you open ```www.amazon.in``` your browser requests website resources, and web servers help deliver those resources to your browser.*
+
+![alt text](image-9.png)
+
+---
+
+**Why do we need a Web Server?**
+
+*Imagine you created a website using HTML. You have written your code, added images and created different webpages.*
+
+*But how can people access your website over the Internet?*
+
+*You need to make your website available through a web server or hosting service*
+
+*A web server helps*
+- *Receive browser requests*
+- *Deliver HTML documents*
+- *Deliver CSS files*
+- *Deliver JavaScript files*
+- *Deliver images and other resources*
+- *Handle HTTP and HTTPS communication*
+
+**Example:** *Suppose you create a portfolio website. When someone visits your portfolio URL, the web server delivers your website files to their browser.*
+
+---
+
+**How does a Web Server work?**
+
+![alt text](image-10.png)
+
+*Suppose a user opens ```www.example.com```*
+
+- *The user enters the website URL in a browser*
+- *The browser finds the server's IP address using DNS*
+- *The browser establishes a connection with the server*
+- *The browser sends an HTTP or HTTPS request*
+- *The server identifies the requested resource*
+- *The server sends an HTTP response*
+- *The browser receives the response*
+- *The browser processes the webpage resources and displays the website*
+
+---
+
+**Types of Web Servers**
+
+*There are several popular web server software products*
+
+- **Apache HTTP Server:** *An open-source web server used to serve websites and web applications*
+- **Nginx:** *A web server commonly used for serving static content, reverse proxying and load balancing*
+- **Microsoft IIS:** *IIS stands for Internet Information Services. It is Microsoft's web server software for Windows*
+- **Node.js:** *Node.js is a JavaScript runtime not a dedicated web server product. It can be used to build HTTP servers and web applications*
+
+*Apache, Nginx and IIS are examples of web server software. Node.js can also serve HTTP requests, but it is not itself a dedicated web server.*
+
+---
+
+**Types of Web Content Served**
+
+*A web server can deliver different types of resources*
+
+| **Resource** | **Purpose** |
+| ------------ | ----------- |
+| HTML | Defines webpage structure |
+| CSS | Defines webpage appearance |
+| JavaScript | Adds webpage functionality |
+| Images | Displays visual content |
+| Audio | Provides sound |
+| Video | Provides video content |
+| JSON | Transfers structured data |
+
+*For example when you visit a webpage, your browser might request an HTML file, a CSS file, a JavaScript file and several images separately.*
+
+---
+
+**Web Server vs Application Server**
+
+| **Web Server** | **Application Server** |
+| -------------- | ---------------------- |
+| Handles HTTP requests and serves web resources | Executes application logic |
+| Commonly serves static files | Commonly processes business logic |
+| **Example:** Nginx | **Example:** Application running on Node.js |
+| Can forward requests to application servers | Can retrieve or update application data |
+
+**Example:** *Imagine an online shopping website*
+- **Web server:** *Delivers the website's HTML, CSS and images*
+- **Application server:** *Processes login, shopping cart and order-related operations*
+- **Database:** *Stores user and order information*
+
+*These roles can be combined in one application or distributed across multiple systems*
+
+![alt text](image-11.png)
+
+---
+
+**Web Hosting**
+
+*Web hosting is a service that makes a website's files and resources available on the Internet using servers*
+
+*For example, you create a portfolio website with HTML, CSS and JavaScript. You can publisj it using a hosting service.*
+
+*Popular hosting platforms include*
+- *GitHub Pages*
+- *Netlify*
+- *Vercel*
+- *Amazon Web Services*
+
+---
 
 
