@@ -19,7 +19,7 @@ Hey everybody!!!
       - [**Request**](#request)
       - [**Response**](#response)
       - [**DNS**](#dns)
-  - [**What is a Web Browser?**](#what-is-a-web-browser)
+    - [**What is a Web Browser?**](#what-is-a-web-browser)
 
 
 # **Web Development Foundations**
@@ -295,7 +295,20 @@ Hey everybody!!!
 
 ---
 
-## **What is a Web Browser?**
+### **What is a Web Browser?**
+
+*A web browser is a software application used to access, retrieve, interpret and display information available on the World Wide Web.*
+
+**Examples:**
+
+- *Google Chrome*
+- *Mozilla Firefox*
+- *Microsoft Edge*
+- *Apple safari*
+- *Opera*
+- *Brave*
+
+---
 
 
 
