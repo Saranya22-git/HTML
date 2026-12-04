@@ -20,6 +20,7 @@ Hey everybody!!!
       - [**Response**](#response)
       - [**DNS**](#dns)
     - [**What is a Web Browser?**](#what-is-a-web-browser)
+    - [**What is a Web Server?**](#what-is-a-web-server)
 
 
 # **Web Development Foundations**
@@ -310,7 +311,64 @@ Hey everybody!!!
 
 ---
 
+**What is Browser Rendering?**
 
+*Browser rendering is the process of converting webpage resources such as HTML and CSS into a visual representation that users can see and interact with.*
+
+*Rendering means converting website code into the webpage that appears on your screen.*
+
+*For example*
+
+![alt text](image-5.png) ![alt text](image-6.png)
+
+---
+
+**What are the main components of a Web Browser?**
+
+*A web browser has several important components*
+
+![alt text](image-7.png)
+
+| **Component** | **Purpose** |
+| ------------- | ----------- |
+| User Interface(UI) | Displays address bar, tabs and buttons |
+| Browser Engine | Coordinates between browser components |
+| Rendering Engine | Displays webpage content |
+| JavaScript Engine | Executes JavaScript code |
+| Networking | Handles network communication | 
+| UI Backend | Draws interface elements using system capabilities |
+| Data Storage | Stores browser data such as cookies and cached resources |
+
+**Rendering Engine:** *It processes HTML and CSS and displays the webpage*
+
+**JavaScript Engine:** *It executes JavaScript code to make webpages interactive*
+
+**Examples of JavaScript Engines include:**
+- *V8 - Used by Chrome and other Chromium-based browsers*
+- *SpiderMonkey - Used by Firefox*
+- *JavaScriptCore - Used by Safari*
+
+---
+
+**What is the difference between a Browser and a Serach Engine?**
+
+| **Web Browser** | **Search Engine** |
+| --------------- | ----------------- |
+| Software application | Web-based service |
+| Used to access websites | Used to find information |
+| Installed or available as an application | Accessed through a browser |
+| **Example:** Chrome | **Example:** Google Search |
+| **Example:** Firefox | **Example:** Bing |
+
+*Google Chrome and Google Search are not the same thing*
+
+![alt text](image-8.png)
+
+---
+
+### **What is a Web Server?**
+
+**
 
 
 
